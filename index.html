@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>懵呆肥猫影业 · 官方播放站</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- 阿里云播放器 -->
+<link rel="stylesheet" href="https://g.alicdn.com/apsara-media-box/imp-web-player/2.35.4/skins/default/aliplayer-min.css" />
+<script src="https://g.alicdn.com/apsara-media-box/imp-web-player/2.35.4/aliplayer-min.js"></script>
+
+<style>
+body{
+  margin:0;
+  background:#0a0a0a;
+  color:#fff;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto;
+}
+
+/* 顶部栏 */
+header{
+  padding:20px 40px;
+  background:linear-gradient(180deg,#000,#111);
+  font-size:22px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+/* 主体布局 */
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:30px;
+}
+
+/* 播放器 */
+#player{
+  width:100%;
+  height:65vh;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 0 40px rgba(0,0,0,0.8);
+}
+
+/* 标题区 */
+.title{
+  margin-top:25px;
+  font-size:28px;
+  font-weight:700;
+}
+
+.desc{
+  margin-top:10px;
+  color:#aaa;
+  line-height:1.6;
+}
+
+/* 选集 */
+.episodes{
+  margin-top:35px;
+}
+
+.episodes h3{
+  margin-bottom:15px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(140px,1fr));
+  gap:15px;
+}
+
+.ep-btn{
+  background:#1a1a1a;
+  border-radius:10px;
+  padding:15px;
+  text-align:center;
+  cursor:pointer;
+  transition:0.2s;
+  border:1px solid #222;
+}
+
+.ep-btn:hover{
+  background:#ffb300;
+  color:#000;
+  transform:scale(1.05);
+}
+
+/* 页脚 */
+footer{
+  margin-top:60px;
+  padding:30px;
+  text-align:center;
+  color:#666;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  懵呆肥猫影业 · 官方播放站
+</header>
+
+<div class="container">
+
+  <!-- 播放器 -->
+  <div id="player"></div>
+
+  <!-- 信息 -->
+  <div class="title">《重生之我在投行无法无天》</div>
+
+  <div class="desc">
+    钟涛重生归来，在投行世界一路横推。  
+    权力、资本、阴谋、爽点拉满。
+  </div>
+
+  <!-- 选集 -->
+  <div class="episodes">
+    <h3>选集播放</h3>
+    <div class="grid">
+      <div class="ep-btn" onclick="playVid('201b0bff0b1671f180a06723a78f0102')">第1集</div>
+      <div class="ep-btn" onclick="playVid('填写VID2')">第2集</div>
+      <div class="ep-btn" onclick="playVid('填写VID3')">第3集</div>
+      <div class="ep-btn" onclick="playVid('填写VID4')">第4集</div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+© 2026 懵呆肥猫影业 | All Rights Reserved
+</footer>
+
+<script>
+var player = new Aliplayer({
+  id:"player",
+  vid:"201b0bff0b1671f180a06723a78f0102",
+  autoplay:false,
+  width:"100%",
+  height:"100%"
+});
+
+function playVid(vid){
+  player.loadByVid(vid);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
